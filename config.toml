@@ -249,7 +249,7 @@ theme = "LoveIt"
       scale = false
       # 是否添加 FullscreenControl
       fullscreen = true
-  [params.math]
+    [params.page.math]
     enable = true
     # default block delimiter is $$ ... $$ and \\[ ... \\]
     # 默认块定界符是 $$ ... $$ 和 \\[ ... \\]
