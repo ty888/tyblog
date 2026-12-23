@@ -32,10 +32,10 @@ theme = "LoveIt"
     title = ""
     weight = 1
   [[menu.main]]
-    identifier = "life"
+    identifier = "cognition"
     pre = ""
-    name = "生活"
-    url = "/life/"
+    name = "每日认知"
+    url = "/cognition/"
     title = ""
     weight = 2
   [[menu.main]]
@@ -44,7 +44,7 @@ theme = "LoveIt"
     name = "随记"
     url = "/notes/"
     title = ""
-    weight = 2
+    weight = 3
   [[menu.main]]
     identifier = "categories"
     pre = ""
@@ -236,7 +236,7 @@ theme = "LoveIt"
     maxShownLines = 100
     [params.page.mapbox]
       # Mapbox GL JS 的 access token
-      accessToken = "pk.eyJ1IjoiamlhbmdiYW8xMTIzIiwiYSI6ImNreTFjeDl3dTAxMWoydm5wY2txdnN3NWYifQ.H4tHuXUVNDWtldkyrXVU2g"
+      accessToken = ""
       # 浅色主题的地图样式
       lightStyle = "mapbox://styles/mapbox/streets-v10"
       # 深色主题的地图样式
